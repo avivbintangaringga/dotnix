@@ -604,11 +604,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1795750450,
-        "narHash": "sha256-0bETNqYne/KAfYk28+6+TAdrm/ExxOmb+9hKZhwviuM=",
+        "lastModified": 1795831198,
+        "narHash": "sha256-/BW2Jlqtu9vq5/T17jsRUFJv52sN/PxhYDNAZ6AdNRs=",
         "owner": "avivbintangaringga",
         "repo": "packages.nix",
-        "rev": "d1189d679e37d21cb46c8e26b85c20e671c46069",
+        "rev": "09ed722dfad1c144134dd9d7df4f14a97a9b558f",
         "type": "github"
       },
       "original": {
