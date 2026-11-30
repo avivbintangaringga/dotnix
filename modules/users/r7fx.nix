@@ -34,6 +34,7 @@
           nv-switch
           desktop
           browsers
+          direnv
           code-editors.minimal
           code-editors.ide
           downloaders
