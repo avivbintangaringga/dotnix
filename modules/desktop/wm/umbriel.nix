@@ -278,6 +278,20 @@
             {
               default_floating = true;
               default_floating_size = {
+                height = 0.4;
+                width = 0.15;
+              };
+              default_pinned = true;
+              default_position = {
+                anchor = "bottom_right";
+                x = 30;
+                y = 30;
+              };
+              match.title = "WhatsApp call";
+            }
+            {
+              default_floating = true;
+              default_floating_size = {
                 height = 0.2;
                 width = 0.2;
               };
