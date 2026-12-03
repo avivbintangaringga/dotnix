@@ -18,7 +18,7 @@
     includes = with dotnix; [
       noctalia
       vicinae
-      screenshot
+      # screenshot
     ];
     homeManager = { pkgs, ... }: {
       imports = [
@@ -143,7 +143,7 @@
             "Mod+O" = "overview-toggle";
             "Mod+P" = "window-toggle-pinned";
             "Mod+Period" = "spawn vicinae deeplink vicinae://launch/core/search-emojis";
-            "Mod+Print" = "spawn screenshot-full";
+            "Mod+Print" = "spawn noctalia msg screenshot-fullscreen";
             "Mod+Q" = "window-close";
             "Mod+R" = "window-cycle-primary-extent";
             "Mod+Return" = "spawn kitty";
@@ -168,7 +168,7 @@
               cooldown_ms = 150;
             };
             "Mod+Z" = "spawn zeditor";
-            "Print" = "spawn screenshot-area";
+            "Print" = "spawn noctalia msg screenshot-region";
             "XF86AudioLowerVolume" = {
               action = "spawn noctalia msg volume-down 3";
               allow_when_locked = true;
