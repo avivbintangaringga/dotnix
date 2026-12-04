@@ -429,11 +429,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796181579,
-        "narHash": "sha256-sQfiyrxsjKNniWqriqaJ1ntU2ilmcXdsiKL8P+Vq8+Y=",
+        "lastModified": 1796351583,
+        "narHash": "sha256-sxPIo4imYVoO4jnnJYI02CUqt0ik1yiM0tmUWqOw64A=",
         "owner": "ruxnlabs",
         "repo": "guesthouse",
-        "rev": "d8c20b1d919cfae141ec801e81764c40c1c2c506",
+        "rev": "550729c6a1812b958967fa3596aa15116579c18e",
         "type": "github"
       },
       "original": {
