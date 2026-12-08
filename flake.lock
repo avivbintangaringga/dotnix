@@ -56,15 +56,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1795962120,
-        "narHash": "sha256-bFvnCxc7DxiTUSz+voVXi/f54BoJfClXcNOPoDedfJk=",
-        "owner": "avivbintangaringga",
+        "lastModified": 1796361847,
+        "narHash": "sha256-PvLD5oqsnWZX2CFbwWCfmAyC8QA6lSAqNluZjeUALo4=",
+        "owner": "olafkfreund",
         "repo": "nix-craftapps",
-        "rev": "ef68669b4ba0e33bde7b6f9a76f8d223137d62b2",
+        "rev": "2ca8afee050b2d9a86b4ff0c81cf973823d5a914",
         "type": "github"
       },
       "original": {
-        "owner": "avivbintangaringga",
+        "owner": "olafkfreund",
         "repo": "nix-craftapps",
         "type": "github"
       }

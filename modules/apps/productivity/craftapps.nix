@@ -34,6 +34,6 @@
   };
   flake-file.inputs.craftapps = {
     inputs.nixpkgs.follows = "nixpkgs";
-    url = "github:avivbintangaringga/nix-craftapps";
+    url = "github:olafkfreund/nix-craftapps";
   };
 }

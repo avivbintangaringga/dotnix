@@ -11,7 +11,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     craftapps = {
-      url = "github:avivbintangaringga/nix-craftapps";
+      url = "github:olafkfreund/nix-craftapps";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dankmaterialshell = {
