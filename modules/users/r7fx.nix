@@ -62,6 +62,7 @@
           ferdium
           spotify
           telegram
+          zoom
 
           kitty
           obs-studio
