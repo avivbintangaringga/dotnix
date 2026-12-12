@@ -23,7 +23,7 @@
 
           appimage
           nix-ld
-          # nix-alien
+          nix-alien
           gvfs
           fuse
           logind
