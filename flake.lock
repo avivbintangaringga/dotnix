@@ -95,11 +95,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797517523,
-        "narHash": "sha256-ttPo5ZNfW35v1BglTur+qFy1T/kPE+MeneD9MT68DAw=",
+        "lastModified": 1797518592,
+        "narHash": "sha256-8CpnnS3hCsuAZD3vcBe1VLer2daGlGQJJiUvJW+GU2s=",
         "owner": "AvengeMedia",
         "repo": "DankMaterialShell",
-        "rev": "5a5527a9339384f7aa37c004f04219fa2e8706a8",
+        "rev": "55b5213dfe064f7a15bbc14a09bef88875217bae",
         "type": "github"
       },
       "original": {
