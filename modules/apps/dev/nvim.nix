@@ -4,7 +4,7 @@
 }:
 {
   flake-file.inputs.nvix = {
-    url = "github:niksingh710/nvix";
+    url = "github:semi710/nvix";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 

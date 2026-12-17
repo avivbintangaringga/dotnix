@@ -5,7 +5,7 @@
 }:
 {
   flake-file.inputs.dankmaterialshell = {
-    url = "github:AvengeMedia/DankMaterialShell";
+    url = "github:duxlabs-dev/dux-shell";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 

@@ -15,7 +15,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dankmaterialshell = {
-      url = "github:AvengeMedia/DankMaterialShell";
+      url = "github:duxlabs-dev/dux-shell";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     den.url = "github:denful/den";
@@ -37,7 +37,7 @@
     llm-agents.url = "github:numtide/llm-agents.nix";
     luciole.url = "github:noctalia-dev/luciole/cachix";
     mango = {
-      url = "github:DreamMaoMao/mango";
+      url = "github:mangowm/mango";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     multiverse.url = "github:fzakaria/nixpkgs-multiverse";
@@ -62,7 +62,7 @@
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
     noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter/cachix";
     nvix = {
-      url = "github:niksingh710/nvix";
+      url = "github:semi710/nvix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     pedantix.url = "github:swarsel/pedantix";
