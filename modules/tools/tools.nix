@@ -35,6 +35,8 @@
         psmisc
         scrcpy
         nix-update
+        ripgrep
+        ripgrep-all
 
         jq
         yt-dlp
